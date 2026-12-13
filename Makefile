@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -std=gnu17 -w
+CFLAGS = -std=gnu99 -w
 PROGRAMMI = des_con_cbc des_base
 
 all: $(PROGRAMMI)

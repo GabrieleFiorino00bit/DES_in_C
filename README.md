@@ -43,11 +43,11 @@ make
 oppure, senza `make`:
 
 ```bash
-gcc -std=gnu17 -w -o des_base    des_base.c
-gcc -std=gnu17 -w -o des_con_cbc des_con_cbc.c
+gcc -std=gnu99 -w -o des_base    des_base.c
+gcc -std=gnu99 -w -o des_con_cbc des_con_cbc.c
 ```
 
-- `-std=gnu17` serve perché il codice usa uno stile C precedente allo standard C23, che dalla versione 15 è quello predefinito di GCC.
+- `-std=gnu99` serve perché il codice usa uno stile C precedente allo standard C23, che dalla versione 15 è quello predefinito di GCC. Lo standard gnu99 è supportato da tutti i compilatori C, anche da quelli meno recenti.
 - `-w` nasconde i warning, che non impediscono la compilazione.
 
 I programmi vanno lanciati **dalla cartella del progetto**, perché leggono e scrivono il file `intero.txt` nella cartella corrente. Dopo ogni operazione tornano al menu: si può cifrare e decifrare più volte di seguito e si esce con `3`.
